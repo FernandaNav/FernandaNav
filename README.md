@@ -5,7 +5,6 @@ I like building things end to end: from databases and web apps to compilers and 
 
 ### 🚀 Projects I've worked on
 - **Pseudo-C Compiler**: a compiler for a C-like language
-- **Hackathon Manager**: full-stack app with an AI agent
 - **Coffee Dryer Automation**: ESP32 + graphical interface to control a drying process
 - **SoloMotos**: sales management web system
 - **Medical Records DB**: comparing PostgreSQL, MySQL, MongoDB and Firebase with hexagonal architecture
