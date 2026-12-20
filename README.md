@@ -1,7 +1,7 @@
 # Hi, I'm Fernanda 👋
 
-Systems Engineering student at **Universidad Rafael Landívar** (Guatemala).
-I like building things end to end: from databases and web apps to compilers and microcontrollers.
+Systems Engineering student from Guatemala.
+I care about both function and design: I like building things that are reliable under the hood and clean on the surface.
 
 ### 🚀 Projects I've worked on
 - **Pseudo-C Compiler**: a compiler for a C-like language
